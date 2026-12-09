@@ -1,5 +1,8 @@
 # war-grizzly-v1
 
+<img width="360" height="360" alt="b2e0e746-6d54-494b-a290-e0208036d064" src="https://github.com/user-attachments/assets/dbda45f5-4a88-4773-94e1-8352f9bc6332" />
+
+
 [![GitHub stars](https://img.shields.io/github/stars/Iankulani/war-grizzly-v1?style=for-the-badge&logo=github)](https://github.com/Iankulani/war-grizzly-v1/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/Iankulani/war-grizzly-v1?style=for-the-badge&logo=github)](https://github.com/Iankulani/war-grizzly-v1/network)
 [![GitHub watchers](https://img.shields.io/github/watchers/Iankulani/war-grizzly-v1?style=for-the-badge&logo=github)](https://github.com/Iankulani/war-grizzly-v1/watchers)
