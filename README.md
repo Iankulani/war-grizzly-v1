@@ -1,5 +1,7 @@
 # war-grizzly-v1
 
+<div align="center">
+
 <img width="360" height="360" alt="b2e0e746-6d54-494b-a290-e0208036d064" src="https://github.com/user-attachments/assets/dbda45f5-4a88-4773-94e1-8352f9bc6332" />
 
 
@@ -21,6 +23,8 @@
 [![Google Chat](https://img.shields.io/badge/Google%20Chat-Integration-00AC47?style=for-the-badge&logo=googlechat&logoColor=white)](https://github.com/Iankulani/war-grizzly-v1)
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-Deployment-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://github.com/Iankulani/war-grizzly-v1)
 [![GitLab CI](https://img.shields.io/badge/GitLab%20CI-Pipeline-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://github.com/Iankulani/war-grizzly-v1)
+
+</div>
 
 # ⚠️ Legal Disclaimer
 
