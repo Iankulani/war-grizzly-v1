@@ -47,18 +47,23 @@ WAR-GRIZZLY-V1 is intended for authorized security testing only.
 
 ### Linux/macOS
 
+
+# Clone the repository'
+
 ```bash
-# Clone the repository
 git clone https://github.com/example/war-grizzly-v1.git
 cd war-grizzly-v1
-
+```
 # Run installation script
+```bash
 chmod +x install.sh
 ./install.sh
+```
 
 # Activate virtual environment
+```bash
 source venv/bin/activate
-
+```
 # Run the application
 
 ```bash
