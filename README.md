@@ -25,7 +25,6 @@
 [![GitLab CI](https://img.shields.io/badge/GitLab%20CI-Pipeline-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://github.com/Iankulani/war-grizzly-v1)
 
 </div>
-
 # ⚠️ Legal Disclaimer
 
 WAR-GRIZZLY-V1 is intended for authorized security testing only.
