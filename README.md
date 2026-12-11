@@ -51,7 +51,7 @@ WAR-GRIZZLY-V1 is intended for authorized security testing only.
 ### Linux/macOS
 
 
-# Clone the repository'
+# Clone the repository
 
 ```bash
 git clone https://github.com/example/war-grizzly-v1.git
