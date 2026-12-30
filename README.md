@@ -25,7 +25,25 @@
 
 </div>
 
-# ⚠️ Legal Disclaimer
+War Grizzly V1 is an advanced cybersecurity and remote command-and-control platform designed for security professionals, penetration testers, and IT administrators who require secure, flexible, and centralized management of remote systems. Built with operational efficiency and control in mind, War Grizzly V1 empowers users to issue commands and manage endpoints through the communication platforms they already trust.
+
+The software supports command execution via multiple integrated channels, including Discord, Telegram, WhatsApp, Slack, Google Chat, and a dedicated Web App. This multi-channel architecture ensures that operators can maintain persistent, reliable access to their systems regardless of location or device, using familiar interfaces that require minimal setup and no specialized client software.
+
+With War Grizzly V1, users can remotely execute commands, monitor system activity, and coordinate security operations in real time. The platform is designed to streamline workflows for red teams, blue teams, and security researchers, enabling rapid response to incidents, efficient task automation, and seamless collaboration across distributed teams.
+
+# Key features include:
+
+Multi-Platform Command Execution – Issue and receive commands through Discord, Telegram, WhatsApp, Slack, Google Chat, and the Web App.
+
+Remote Command Execution – Execute commands on remote systems securely and efficiently.
+
+Centralized Control – Manage multiple endpoints from a single, unified interface.
+
+Real-Time Communication – Receive instant feedback and output from remote systems.
+
+Accessible Web App – A browser-based interface for operators who prefer a dedicated dashboard.
+
+War Grizzly V1 is built for professionals who demand reliability, versatility, and speed in their cybersecurity operations. Whether you are conducting authorized penetration testing, managing incident response, or overseeing remote infrastructure, War Grizzly V1 provides the tools you need to stay in control—anytime, anywhere.
 
 WAR-GRIZZLY-V1 is intended for authorized security testing only.
 
